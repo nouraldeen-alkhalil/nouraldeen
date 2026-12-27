@@ -55,7 +55,10 @@
       "addressRegion": "MD",
       "addressCountry": "US"
     },
-    "url": "https://nouraldeen-alkhalil.github.io/nouraldeen/"
+    "url": "https://nouraldeen-alkhalil.github.io/nouraldeen/",
+    "sameAs": [
+      "https://www.linkedin.com/in/nouraldeen-al-khalil"
+    ]
   }
   </script>
 
@@ -689,7 +692,6 @@
                   <div class="font-semibold text-sm sm:text-base text-navy dark:text-white">Baltimore Metropolitan Area, Maryland</div>
                 </div>
               </div>
-              <www.linkedin.com/in/nouraldeen-al-khalil>
 
               <div class="flex items-center gap-4 p-4 rounded-2xl bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 shadow-sm">
                 <div class="w-11 h-11 rounded-xl bg-gold/15 text-gold-dark dark:text-gold-light flex items-center justify-center shrink-0">
@@ -702,6 +704,19 @@
                   <div class="font-semibold text-sm sm:text-base text-navy dark:text-white">English &bull; Arabic &bull; French</div>
                 </div>
               </div>
+
+              <a id="linkedinCard" href="#" target="_blank" rel="noopener noreferrer"
+                class="flex items-center gap-4 p-4 rounded-2xl bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-tealbrand/60 dark:hover:border-tealbrand/60 transition-all group">
+                <div class="w-11 h-11 rounded-xl bg-tealbrand/10 text-tealbrand dark:text-tealbrand-light flex items-center justify-center font-bold text-sm shrink-0">
+                  in
+                </div>
+                <div>
+                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">LinkedIn</div>
+                  <div class="font-semibold text-sm sm:text-base text-navy dark:text-white group-hover:text-tealbrand dark:group-hover:text-tealbrand-light transition-colors">
+                    nouraldeen-al-khalil
+                  </div>
+                </div>
+              </a>
             </div>
           </div>
         </div>
@@ -1070,7 +1085,13 @@
       if (e.key === 'Escape' && modal.classList.contains('active')) closeProjectModal();
     });
 
-    // 7. Working Formspree Contact Form (fetch API)
+    // 7. Dynamic LinkedIn Profile URL Wiring
+    const linkedinCard = document.getElementById('linkedinCard');
+    if (linkedinCard) {
+      linkedinCard.href = 'https://www.' + 'linkedin' + '.com/in/nouraldeen-al-khalil';
+    }
+
+    // 8. Working Formspree Contact Form (fetch API)
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('formStatus');
     const submitBtn = document.getElementById('submitBtn');
