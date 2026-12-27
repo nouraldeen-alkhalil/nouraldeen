@@ -4,25 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nouraldeen &ldquo;Deen&rdquo; Al Khalil | MHA Candidate &middot; CPHQ &middot; CPB</title>
-  <meta name="description" content="Executive portfolio of Nouraldeen 'Deen' Al Khalil — International Care Coordinator at Johns Hopkins Medicine International (Baltimore, MD), SNHU MHA Candidate (Aug 2027), NAHQ CPHQ, AAPC CPB, and Cornell Strategic Leadership certificate holder with 12+ years of healthcare operations leadership." />
+  <meta name="description" content="Executive portfolio of Nouraldeen 'Deen' Al Khalil — International Care Coordinator at Johns Hopkins Medicine International, SNHU MHA Candidate (August 2027), NAHQ CPHQ, AAPC CPB, and Cornell Strategic Leadership certificate holder with 12+ years of healthcare operations leadership." />
   <meta name="author" content="Nouraldeen Al Khalil" />
-  <link rel="canonical" href="https://nouraldeen-alkhalil.github.io/nouraldeen/" />
 
   <!-- Open Graph / Social Preview Metadata -->
   <meta property="og:title" content="Nouraldeen 'Deen' Al Khalil | Healthcare Administration & Quality Leader" />
   <meta property="og:description" content="Bridging Clinical Quality, Revenue Integrity & Global Patient Access. International Care Coordinator at Johns Hopkins Medicine International · CPHQ · CPB · MHA Candidate." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://nouraldeen-alkhalil.github.io/nouraldeen/" />
-  <meta property="og:image" content="https://nouraldeen-alkhalil.github.io/nouraldeen/profile.jpg" />
+  <meta property="og:image" content="profile.jpg" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter Card Metadata -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nouraldeen 'Deen' Al Khalil | MHA Candidate · CPHQ · CPB" />
-  <meta name="twitter:description" content="Healthcare Quality, Revenue Integrity & International Care Coordination Leader at Johns Hopkins Medicine International." />
-  <meta name="twitter:image" content="https://nouraldeen-alkhalil.github.io/nouraldeen/profile.jpg" />
+  <meta name="twitter:description" content="Healthcare Quality, Revenue Integrity & Global Patient Access Leader at Johns Hopkins Medicine International." />
+  <meta name="twitter:image" content="profile.jpg" />
 
-  <!-- JSON-LD Person Structured Data for Google Search -->
+  <!-- JSON-LD Person Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,7 +28,7 @@
     "name": "Nouraldeen Al Khalil",
     "alternateName": "Deen Al Khalil",
     "jobTitle": "International Care Coordinator",
-    "image": "https://nouraldeen-alkhalil.github.io/nouraldeen/profile.jpg",
+    "image": "profile.jpg",
     "worksFor": {
       "@type": "Organization",
       "name": "Johns Hopkins Medicine International"
@@ -66,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS via CDN -->
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -81,32 +79,31 @@
             navy: {
               DEFAULT: '#0B192C',
               light: '#132743',
-              muted: '#1E3A5F',
+              deep: '#07101C',
             },
-            obsidian: '#07101C',
-            canvas: '#F8FAFC',
-            tealaccent: {
+            tealbrand: {
               DEFAULT: '#0F766E',
               light: '#14B8A6',
-              dark: '#0D5E57',
+              dark: '#115E59',
             },
             gold: {
               DEFAULT: '#D4AF37',
-              light: '#E5C76B',
-              dark: '#AA8A23',
-            }
+              light: '#E6CA6B',
+              dark: '#B28F22',
+            },
+            canvas: '#F8FAFC',
           }
         }
       }
     };
   </script>
 
-  <!-- Persist Theme Immediately to Prevent Flash -->
+  <!-- Prevent theme flash on load -->
   <script>
     (function () {
       try {
-        const saved = localStorage.getItem('deen-portfolio-theme');
-        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        const stored = localStorage.getItem('deen-portfolio-theme');
+        if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
           document.documentElement.classList.add('dark');
         }
       } catch (err) {}
@@ -114,17 +111,15 @@
   </script>
 
   <style>
-    /* Glassmorphic Sticky Navbar */
     .glass-nav {
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
     }
 
-    /* Subtle Editorial Grid Background */
     .editorial-grid {
       background-image:
-        linear-gradient(to right, rgba(11, 25, 44, 0.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(11, 25, 44, 0.035) 1px, transparent 1px);
+        linear-gradient(to right, rgba(11, 25, 44, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 25, 44, 0.04) 1px, transparent 1px);
       background-size: 48px 48px;
     }
     .dark .editorial-grid {
@@ -133,15 +128,6 @@
         linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
     }
 
-    /* Gentle Ambient Orbs */
-    @keyframes orbFloat {
-      0%, 100% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(18px, -14px) scale(1.04); }
-    }
-    .orb-slow { animation: orbFloat 16s ease-in-out infinite; }
-    .orb-slow-alt { animation: orbFloat 20s ease-in-out infinite reverse; }
-
-    /* Scroll Reveal Animation */
     .reveal {
       opacity: 0;
       transform: translateY(20px);
@@ -152,7 +138,6 @@
       transform: translateY(0);
     }
 
-    /* Smooth Accordion */
     .accordion-content {
       display: grid;
       grid-template-rows: 0fr;
@@ -168,7 +153,6 @@
       transform: rotate(180deg);
     }
 
-    /* Case Study Modal Transitions */
     .modal-backdrop {
       opacity: 0;
       pointer-events: none;
@@ -186,38 +170,30 @@
       transform: translateY(0) scale(1);
     }
 
-    /* Toast Notification */
-    #toast {
-      transform: translateY(130%);
-      opacity: 0;
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
-    }
-    #toast.show {
-      transform: translateY(0);
-      opacity: 1;
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
     }
   </style>
 </head>
-
-<body class="bg-canvas text-navy dark:bg-obsidian dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-tealaccent selection:text-white overflow-x-hidden">
+<body class="bg-canvas text-navy dark:bg-navy-deep dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-tealbrand selection:text-white overflow-x-hidden">
 
   <!-- ==========================================
-       1. STICKY GLASSMORPHIC NAVBAR
+       1. STICKY GLASSMORPHIC NAVIGATION
        ========================================== -->
-  <header class="sticky top-0 z-40 w-full border-b border-slate-200/80 dark:border-slate-800/80 bg-canvas/85 dark:bg-obsidian/85 glass-nav">
+  <header class="sticky top-0 z-40 w-full border-b border-slate-200/80 dark:border-slate-800/80 bg-canvas/85 dark:bg-navy-deep/85 glass-nav">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20">
 
-        <!-- Brand Monogram -->
+        <!-- Brand Mark -->
         <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
-          <div class="w-10 h-10 rounded-xl bg-navy dark:bg-tealaccent text-white flex items-center justify-center font-serif italic font-semibold text-lg tracking-tight shadow-sm ring-1 ring-gold/60 group-hover:scale-105 transition-transform">
+          <div class="w-10 h-10 rounded-xl bg-navy dark:bg-tealbrand text-white flex items-center justify-center font-serif italic font-semibold text-lg tracking-tight shadow-sm ring-1 ring-gold/60 group-hover:scale-105 transition-transform">
             DK
           </div>
           <div class="leading-tight">
             <div class="font-bold text-sm sm:text-base text-navy dark:text-white tracking-tight">
               Deen Al Khalil
             </div>
-            <div class="text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase text-tealaccent dark:text-tealaccent-light">
+            <div class="text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase text-tealbrand dark:text-tealbrand-light">
               MHA CANDIDATE &bull; CPHQ &bull; CPB
             </div>
           </div>
@@ -225,16 +201,16 @@
 
         <!-- Desktop Nav Links -->
         <nav class="hidden md:flex items-center gap-1 lg:gap-2" aria-label="Primary Navigation">
-          <a href="#about" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">About</a>
-          <a href="#experience" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Experience</a>
-          <a href="#projects" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Projects</a>
-          <a href="#credentials" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Credentials</a>
-          <a href="#contact" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Contact</a>
+          <a href="#about" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/50 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">About</a>
+          <a href="#experience" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/50 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Experience</a>
+          <a href="#projects" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/50 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Projects</a>
+          <a href="#credentials" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/50 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Credentials</a>
+          <a href="#contact" class="px-3.5 py-2 rounded-full text-sm font-medium text-slate-600 hover:text-navy hover:bg-slate-200/50 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Contact</a>
         </nav>
 
-        <!-- Actions: Theme Toggle + Connect CTA + Mobile Menu -->
+        <!-- Actions: Theme Toggle + Connect + Mobile Menu -->
         <div class="flex items-center gap-2 sm:gap-3">
-          <button id="themeToggle" type="button" aria-label="Toggle light and dark mode"
+          <button id="themeToggle" type="button" aria-label="Toggle dark mode"
             class="p-2.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-navy-light text-slate-600 dark:text-gold-light hover:border-gold transition-colors shadow-sm">
             <svg id="sunIcon" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
@@ -244,14 +220,14 @@
             </svg>
           </button>
 
-          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-navy dark:bg-tealaccent text-white text-sm font-semibold hover:bg-navy-light dark:hover:bg-tealaccent-dark transition-all shadow-sm ring-1 ring-gold/40">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-navy dark:bg-tealbrand text-white text-sm font-semibold hover:bg-navy-light dark:hover:bg-tealbrand-dark transition-all shadow-sm ring-1 ring-gold/40">
             Connect
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
           </a>
 
-          <button id="mobileMenuBtn" type="button" aria-label="Open mobile navigation menu"
+          <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu"
             class="md:hidden p-2.5 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-navy-light text-navy dark:text-slate-200">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
@@ -266,7 +242,7 @@
         <a href="#experience" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-light">Experience</a>
         <a href="#projects" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-light">Projects</a>
         <a href="#credentials" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-navy-light">Credentials</a>
-        <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-tealaccent dark:text-tealaccent-light hover:bg-slate-100 dark:hover:bg-navy-light">Contact</a>
+        <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-tealbrand dark:text-tealbrand-light hover:bg-slate-100 dark:hover:bg-navy-light">Connect</a>
       </div>
     </div>
   </header>
@@ -276,41 +252,43 @@
          2. HERO / EXECUTIVE PROFILE (TWO-COLUMN)
          ========================================== -->
     <section id="about" class="relative overflow-hidden border-b border-slate-200/80 dark:border-slate-800/80 editorial-grid">
-      <div class="orb-slow pointer-events-none absolute -top-28 -right-24 w-[30rem] h-[30rem] rounded-full bg-tealaccent/15 dark:bg-tealaccent/20 blur-3xl"></div>
-      <div class="orb-slow-alt pointer-events-none absolute bottom-0 -left-32 w-[26rem] h-[26rem] rounded-full bg-gold/15 dark:bg-gold/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute -top-24 -right-24 w-[30rem] h-[30rem] rounded-full bg-tealbrand/15 dark:bg-tealbrand/20 blur-3xl"></div>
+      <div class="pointer-events-none absolute bottom-0 -left-24 w-[24rem] h-[24rem] rounded-full bg-gold/15 dark:bg-gold/10 blur-3xl"></div>
 
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 sm:pt-20 sm:pb-24">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-          <!-- Left Column: Executive Narrative -->
+          <!-- Left Column: Editorial Headline & Narrative -->
           <div class="lg:col-span-7 reveal">
             <div class="flex items-center gap-3 mb-4">
               <span class="h-px w-8 bg-gold"></span>
-              <span class="text-xs font-bold uppercase tracking-[0.22em] text-tealaccent dark:text-tealaccent-light">Executive Profile</span>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-tealbrand dark:text-tealbrand-light">
+                Executive Profile
+              </span>
             </div>
 
-            <h1 class="font-serif font-semibold text-4xl sm:text-5xl lg:text-[3.5rem] text-navy dark:text-white leading-[1.09] tracking-tight mb-6">
-              Bridging Clinical Quality, <span class="italic text-tealaccent dark:text-tealaccent-light">Revenue Integrity</span> &amp; Global Patient Access
+            <h1 class="font-serif font-semibold text-4xl sm:text-5xl lg:text-[3.5rem] text-navy dark:text-white leading-[1.1] tracking-tight mb-6">
+              Bridging Clinical Quality, <span class="italic text-tealbrand dark:text-tealbrand-light">Revenue Integrity</span> &amp; Global Patient Access
             </h1>
 
-            <div class="space-y-4 text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
+            <div class="space-y-4 text-base sm:text-[1.05rem] text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mb-8">
               <p>
-                With over 12 years of progressive healthcare leadership—advancing from high-volume patient services supervision and quality accreditation chapter ownership at <strong class="text-navy dark:text-white font-semibold">Dr. Sulaiman Al Habib Medical Group</strong> in Saudi Arabia to serving as an International Care Coordinator at <strong class="text-navy dark:text-white font-semibold">Johns Hopkins Medicine International</strong> in Baltimore, MD—I bring a systems-level perspective to global care delivery.
+                With over 12 years of progressive healthcare leadership—advancing from high-volume patient services supervision and quality accreditation chapter ownership at <strong class="text-navy dark:text-white font-semibold">Dr. Sulaiman Al Habib Medical Group</strong> in Saudi Arabia to coordinating complex international care pathways at <strong class="text-navy dark:text-white font-semibold">Johns Hopkins Medicine International</strong> in Baltimore, MD—I bring a systems-level perspective to safe, high-reliability care delivery.
               </p>
               <p>
-                Concurrently pursuing a Master of Science in Healthcare Administration at <strong class="text-navy dark:text-white font-semibold">Southern New Hampshire University</strong> (conferral August 2027), I pair graduate training in health economics, regulatory compliance, and policy with <strong class="text-navy dark:text-white font-semibold">NAHQ CPHQ</strong>, <strong class="text-navy dark:text-white font-semibold">AAPC CPB</strong>, and <strong class="text-navy dark:text-white font-semibold">Cornell Strategic Leadership</strong> credentials.
+                Currently pursuing my Master of Science in Healthcare Administration at <strong class="text-navy dark:text-white font-semibold">Southern New Hampshire University</strong> (conferral August 2027), I pair graduate training in health economics, regulatory compliance, and policy with board credentials in <strong class="text-navy dark:text-white font-semibold">NAHQ CPHQ</strong>, <strong class="text-navy dark:text-white font-semibold">AAPC CPB</strong>, and <strong class="text-navy dark:text-white font-semibold">Cornell Strategic Leadership</strong>.
               </p>
             </div>
 
             <!-- Action Buttons -->
             <div class="flex flex-wrap items-center gap-3.5">
-              <a href="#projects" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-navy dark:bg-tealaccent text-white font-semibold text-sm sm:text-base hover:bg-navy-light dark:hover:bg-tealaccent-dark transition-all shadow-lg shadow-navy/15 dark:shadow-tealaccent/20 hover:-translate-y-0.5">
+              <a href="#projects" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-navy dark:bg-tealbrand text-white font-semibold text-sm sm:text-base hover:bg-navy-light dark:hover:bg-tealbrand-dark transition-all shadow-lg shadow-navy/15 dark:shadow-tealbrand/20 hover:-translate-y-0.5">
                 Explore Case Studies
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
                 </svg>
               </a>
-              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white dark:bg-navy text-navy dark:text-white border border-slate-300 dark:border-slate-700 font-semibold text-sm sm:text-base hover:border-gold hover:text-navy dark:hover:border-gold-light transition-all shadow-sm hover:-translate-y-0.5">
+              <a href="#contact" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white dark:bg-navy text-navy dark:text-white border border-slate-300 dark:border-slate-700 font-semibold text-sm sm:text-base hover:border-tealbrand hover:text-tealbrand dark:hover:border-tealbrand-light dark:hover:text-tealbrand-light transition-all shadow-sm hover:-translate-y-0.5">
                 Let&rsquo;s Connect
               </a>
             </div>
@@ -318,48 +296,49 @@
 
           <!-- Right Column: Prominent Portrait Headshot Card -->
           <div class="lg:col-span-5 reveal">
-            <div class="relative mx-auto max-w-sm lg:max-w-none p-2.5 rounded-3xl bg-white dark:bg-navy border border-slate-200 dark:border-slate-700/80 shadow-2xl">
-              <div class="relative overflow-hidden rounded-2xl">
-                <img
-                  src="profile.jpg"
-                  alt="Nouraldeen Deen Al Khalil"
-                  class="w-full h-80 sm:h-96 object-cover object-top rounded-2xl shadow-xl ring-1 ring-slate-200 dark:ring-slate-700"
-                  onerror="this.onerror=null;this.src='https://placehold.co/600x720/0B192C/FFFFFF?text=Deen+Al+Khalil';"
-                />
-                <!-- Subtle Bottom Caption Overlay Badge -->
-                <div class="absolute inset-x-3 bottom-3 px-4 py-2.5 rounded-xl bg-navy/85 dark:bg-obsidian/85 backdrop-blur-md border border-white/15 shadow-lg">
-                  <p class="text-[11px] sm:text-xs font-semibold text-white text-center tracking-wide">
-                    Baltimore Metropolitan Area, MD &bull; Multilingual: EN / AR / FR
-                  </p>
+            <div class="relative max-w-md mx-auto lg:ml-auto">
+              <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-tealbrand/25 via-gold/20 to-navy/10 blur-xl opacity-75 pointer-events-none"></div>
+              <div class="relative rounded-3xl p-2.5 bg-white/90 dark:bg-navy/90 border border-slate-200 dark:border-slate-700 shadow-2xl">
+                <div class="relative overflow-hidden rounded-2xl">
+                  <img
+                    src="profile.jpg"
+                    alt="Nouraldeen Deen Al Khalil"
+                    class="w-full h-80 sm:h-96 object-cover object-top rounded-2xl shadow-xl ring-1 ring-slate-200 dark:ring-slate-700"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x760/0B192C/E6CA6B?text=Deen+Al+Khalil';"
+                  />
+                  <!-- Subtle Caption Overlay Badge -->
+                  <div class="absolute inset-x-3 bottom-3 px-4 py-2.5 rounded-xl bg-navy/80 backdrop-blur-md border border-white/15 text-white shadow-lg">
+                    <div class="text-xs font-semibold tracking-wide text-gold-light">
+                      Baltimore Metropolitan Area, MD &bull; Multilingual: EN / AR / FR
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
         </div>
-      </div>
-    </section>
 
-    <!-- ==========================================
-         3. METRIC RIBBON
-         ========================================== -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10 reveal">
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
-        <div class="bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-md hover:border-gold/60 transition-colors">
-          <div class="font-serif font-bold text-3xl sm:text-4xl text-navy dark:text-white leading-none">12+ Years</div>
-          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">Healthcare Leadership</div>
-        </div>
-        <div class="bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-md hover:border-tealaccent/60 transition-colors">
-          <div class="font-serif font-bold text-3xl sm:text-4xl text-tealaccent dark:text-tealaccent-light leading-none">6+</div>
-          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">SNHU HEaRT Challenges</div>
-        </div>
-        <div class="bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-md hover:border-gold/60 transition-colors">
-          <div class="font-serif font-bold text-3xl sm:text-4xl text-navy dark:text-white leading-none">3</div>
-          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">Executive Credentials</div>
-        </div>
-        <div class="bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-md hover:border-tealaccent/60 transition-colors">
-          <div class="font-serif font-bold text-3xl sm:text-4xl text-tealaccent dark:text-tealaccent-light leading-none">Cohort 6</div>
-          <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">JHM Access Leadership Academy</div>
+        <!-- ==========================================
+             3. METRIC RIBBON
+             ========================================== -->
+        <div class="reveal mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="bg-white/90 dark:bg-navy/90 backdrop-blur-md border border-slate-200/90 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm hover:border-gold/60 transition-colors">
+            <div class="font-serif font-bold text-3xl sm:text-4xl text-navy dark:text-white leading-none">12+</div>
+            <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">Years Healthcare Leadership</div>
+          </div>
+          <div class="bg-white/90 dark:bg-navy/90 backdrop-blur-md border border-slate-200/90 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm hover:border-tealbrand/60 transition-colors">
+            <div class="font-serif font-bold text-3xl sm:text-4xl text-tealbrand dark:text-tealbrand-light leading-none">6+</div>
+            <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">SNHU HEaRT Challenges</div>
+          </div>
+          <div class="bg-white/90 dark:bg-navy/90 backdrop-blur-md border border-slate-200/90 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm hover:border-gold/60 transition-colors">
+            <div class="font-serif font-bold text-3xl sm:text-4xl text-navy dark:text-white leading-none">3</div>
+            <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">Executive Credentials</div>
+          </div>
+          <div class="bg-white/90 dark:bg-navy/90 backdrop-blur-md border border-slate-200/90 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm hover:border-tealbrand/60 transition-colors">
+            <div class="font-serif font-bold text-2xl sm:text-3xl text-tealbrand dark:text-tealbrand-light leading-none pt-1">Cohort 6</div>
+            <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-2">JHM Access Leadership Academy</div>
+          </div>
         </div>
       </div>
     </section>
@@ -367,41 +346,43 @@
     <!-- ==========================================
          4. CORE COMPETENCIES (INTERACTIVE TABS)
          ========================================== -->
-    <section class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
-      <div class="bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-10 shadow-sm">
+    <section class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal bg-white dark:bg-navy border border-slate-200/90 dark:border-slate-800 rounded-3xl p-6 sm:p-10 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
           <div>
             <div class="flex items-center gap-3 mb-2">
               <span class="h-px w-8 bg-gold"></span>
-              <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealaccent dark:text-tealaccent-light">Capabilities</span>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealbrand dark:text-tealbrand-light">Capabilities Matrix</span>
             </div>
-            <h2 class="font-serif font-semibold text-3xl sm:text-4xl text-navy dark:text-white">Core Competencies</h2>
+            <h2 class="font-serif font-semibold text-3xl sm:text-4xl text-navy dark:text-white tracking-tight">
+              Core Competencies
+            </h2>
           </div>
-          <p class="text-sm text-slate-500 dark:text-slate-400">Select a domain to explore operational expertise.</p>
+          <p class="text-sm text-slate-500 dark:text-slate-400">
+            Select a domain to inspect key operational capabilities.
+          </p>
         </div>
 
-        <!-- Tabs -->
-        <div class="flex flex-wrap gap-2 mb-7" id="competencyTabs" role="tablist" aria-label="Core Competencies">
-          <button type="button" data-comp="quality" class="comp-tab active px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-navy text-white border-navy dark:bg-tealaccent dark:border-tealaccent">
+        <div class="flex flex-wrap gap-2 mb-7" id="competencyTabs" role="tablist" aria-label="Core competency domains">
+          <button type="button" data-comp="quality" class="comp-tab active px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-navy text-white border-navy dark:bg-tealbrand dark:border-tealbrand">
             Quality &amp; Safety
           </button>
-          <button type="button" data-comp="rcm" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-comp="rcm" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
             Revenue Cycle &amp; Billing
           </button>
-          <button type="button" data-comp="intl" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-comp="intl" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
             International Care Coordination
           </button>
-          <button type="button" data-comp="leadership" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-comp="leadership" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
             Strategic Leadership
           </button>
-          <button type="button" data-comp="multilingual" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-comp="multilingual" class="comp-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-canvas text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy-light dark:text-slate-300 dark:border-slate-700">
             Multilingual Operations
           </button>
         </div>
 
-        <!-- Dynamic Panel -->
-        <div id="competencyPanel" class="p-6 sm:p-8 rounded-2xl bg-canvas dark:bg-navy-light/60 border border-slate-200/80 dark:border-slate-700/80 transition-opacity duration-200">
-          <!-- Injected by JS -->
+        <div id="competencyPanel" class="p-6 sm:p-7 rounded-2xl bg-canvas dark:bg-navy-light/70 border border-slate-200/80 dark:border-slate-700/80 transition-opacity duration-200">
+          <!-- Populated by JS -->
         </div>
       </div>
     </section>
@@ -409,41 +390,40 @@
     <!-- ==========================================
          5. INTERACTIVE EXPERIENCE TIMELINE
          ========================================== -->
-    <section id="experience" class="py-20 sm:py-24 bg-white dark:bg-navy/50 border-y border-slate-200/80 dark:border-slate-800/80">
+    <section id="experience" class="py-16 sm:py-24 bg-white dark:bg-navy/50 border-y border-slate-200/80 dark:border-slate-800/80">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
           <div class="inline-flex items-center gap-3 mb-3">
             <span class="h-px w-8 bg-gold"></span>
-            <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealaccent dark:text-tealaccent-light">Career Trajectory</span>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealbrand dark:text-tealbrand-light">Career Trajectory</span>
             <span class="h-px w-8 bg-gold"></span>
           </div>
           <h2 class="font-serif font-semibold text-3xl sm:text-5xl text-navy dark:text-white tracking-tight">
-            Interactive Experience Timeline
+            Executive Experience Timeline
           </h2>
           <p class="text-sm sm:text-base text-slate-500 dark:text-slate-400 mt-3">
-            Click any role below to expand leadership scope, operational impact, and core focus areas.
+            Select any appointment below to expand operational scope and leadership highlights.
           </p>
         </div>
 
-        <div class="relative space-y-5 before:hidden sm:before:block before:absolute before:left-[2.35rem] before:top-6 before:bottom-6 before:w-px before:bg-gradient-to-b before:from-tealaccent before:via-gold/70 before:to-slate-200 dark:before:to-slate-800">
-
+        <div class="space-y-4">
           <!-- Role 1 -->
-          <div class="reveal accordion-item open relative bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all">
-            <button type="button" class="accordion-trigger w-full px-6 sm:px-7 py-6 flex items-start sm:items-center justify-between gap-4 text-left focus:outline-none">
-              <div class="flex items-start gap-4 sm:gap-5">
-                <div class="relative z-10 w-12 h-12 shrink-0 rounded-2xl bg-navy dark:bg-tealaccent text-white flex items-center justify-center font-serif italic font-semibold text-lg shadow-sm ring-2 ring-gold/40">
+          <div class="reveal accordion-item open bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-start sm:items-center justify-between gap-4 text-left focus:outline-none">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-navy dark:bg-tealbrand text-white flex items-center justify-center font-serif italic font-semibold text-base ring-1 ring-gold/50 mt-0.5">
                   JH
                 </div>
                 <div>
-                  <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-tealaccent dark:text-tealaccent-light mb-1">Current Role</span>
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-widest text-tealbrand dark:text-tealbrand-light mb-0.5">Current Role</span>
                   <h3 class="text-lg sm:text-xl font-bold text-navy dark:text-white leading-snug">
                     International Care Coordinator
                   </h3>
-                  <p class="text-sm font-semibold text-tealaccent dark:text-tealaccent-light mt-0.5">
+                  <p class="text-sm font-semibold text-tealbrand dark:text-tealbrand-light">
                     Johns Hopkins Medicine International
                   </p>
-                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-                    Baltimore, MD &nbsp;&middot;&nbsp; July 2024 – Present
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+                    Baltimore, MD &nbsp;|&nbsp; July 2024 – Present
                   </p>
                 </div>
               </div>
@@ -452,36 +432,35 @@
               </svg>
             </button>
             <div class="accordion-content">
-              <div class="accordion-inner px-6 sm:px-7 pb-7 pt-1 sm:pl-[5.75rem]">
-                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
-                  Coordinating complex international patient care pathways, translation scheduling workflows, and cross-functional stakeholder alignment across clinical and administrative departments. Completed the Johns Hopkins Medicine Patient Access Leadership Academy (Cohort 6, December 2026).
+              <div class="accordion-inner px-6 pb-6 pt-1 sm:pl-[4.75rem]">
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                  Coordinating complex international patient care pathways, multidisciplinary scheduling, and translation workflows across clinical and administrative units. Graduate of the <strong class="text-navy dark:text-white font-semibold">Johns Hopkins Medicine Patient Access Leadership Academy (Cohort 6, December 2026)</strong>.
                 </p>
                 <div class="flex flex-wrap gap-2">
-                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Care Pathway Coordination</span>
+                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Cross-Border Care Pathways</span>
                   <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Translation Workflows</span>
-                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Multilingual Operations</span>
-                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-gold/50 text-navy dark:text-gold-light">Cohort 6 &middot; Dec 2026</span>
+                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Stakeholder Alignment</span>
                 </div>
               </div>
             </div>
           </div>
 
           <!-- Role 2 -->
-          <div class="reveal accordion-item relative bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all">
-            <button type="button" class="accordion-trigger w-full px-6 sm:px-7 py-6 flex items-start sm:items-center justify-between gap-4 text-left focus:outline-none">
-              <div class="flex items-start gap-4 sm:gap-5">
-                <div class="relative z-10 w-12 h-12 shrink-0 rounded-2xl bg-tealaccent/15 text-tealaccent dark:text-tealaccent-light border border-tealaccent/30 flex items-center justify-center font-serif italic font-semibold text-lg shadow-sm">
+          <div class="reveal accordion-item bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-start sm:items-center justify-between gap-4 text-left focus:outline-none">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-tealbrand/15 text-tealbrand dark:text-tealbrand-light flex items-center justify-center font-serif italic font-semibold text-base mt-0.5">
                   PA
                 </div>
                 <div>
                   <h3 class="text-lg sm:text-xl font-bold text-navy dark:text-white leading-snug">
                     Patient Access &amp; Registration Specialist
                   </h3>
-                  <p class="text-sm font-semibold text-tealaccent dark:text-tealaccent-light mt-0.5">
+                  <p class="text-sm font-semibold text-tealbrand dark:text-tealbrand-light">
                     Johns Hopkins Medicine
                   </p>
-                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-                    Baltimore, MD &nbsp;&middot;&nbsp; Prior to July 2024
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+                    Baltimore, MD &nbsp;|&nbsp; Prior to July 2024
                   </p>
                 </div>
               </div>
@@ -490,35 +469,35 @@
               </svg>
             </button>
             <div class="accordion-content">
-              <div class="accordion-inner px-6 sm:px-7 pb-7 pt-1 sm:pl-[5.75rem]">
-                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
-                  Supported high-accuracy patient registration, insurance verification, and front-end revenue cycle integrity within a leading academic health system, ensuring a welcoming and compliant arrival experience for diverse patient populations.
+              <div class="accordion-inner px-6 pb-6 pt-1 sm:pl-[4.75rem]">
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                  Managed accurate patient registration, insurance verification, and front-end revenue cycle readiness within high-acuity academic medical center operations—supporting seamless patient onboarding and reduced administrative friction.
                 </p>
                 <div class="flex flex-wrap gap-2">
                   <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Patient Access</span>
                   <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Front-End Revenue Integrity</span>
-                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Insurance Verification</span>
+                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">EHR Registration Accuracy</span>
                 </div>
               </div>
             </div>
           </div>
 
           <!-- Role 3 -->
-          <div class="reveal accordion-item relative bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all">
-            <button type="button" class="accordion-trigger w-full px-6 sm:px-7 py-6 flex items-start sm:items-center justify-between gap-4 text-left focus:outline-none">
-              <div class="flex items-start gap-4 sm:gap-5">
-                <div class="relative z-10 w-12 h-12 shrink-0 rounded-2xl bg-gold/15 text-gold-dark dark:text-gold-light border border-gold/40 flex items-center justify-center font-serif italic font-semibold text-lg shadow-sm">
+          <div class="reveal accordion-item bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-start sm:items-center justify-between gap-4 text-left focus:outline-none">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-gold/15 text-gold-dark dark:text-gold-light border border-gold/40 flex items-center justify-center font-serif italic font-semibold text-base mt-0.5">
                   SH
                 </div>
                 <div>
                   <h3 class="text-lg sm:text-xl font-bold text-navy dark:text-white leading-snug">
                     Health Services Supervisor, Patient Services Supervisor &amp; Quality Link Chapter Owner
                   </h3>
-                  <p class="text-sm font-semibold text-tealaccent dark:text-tealaccent-light mt-0.5">
+                  <p class="text-sm font-semibold text-tealbrand dark:text-tealbrand-light">
                     Dr. Sulaiman Al Habib Medical Group
                   </p>
-                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-                    Saudi Arabia &nbsp;&middot;&nbsp; 12 Years
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+                    Saudi Arabia &nbsp;|&nbsp; 12 Years
                   </p>
                 </div>
               </div>
@@ -527,56 +506,53 @@
               </svg>
             </button>
             <div class="accordion-content">
-              <div class="accordion-inner px-6 sm:px-7 pb-7 pt-1 sm:pl-[5.75rem]">
-                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
-                  Directed patient and health services operations across high-volume clinical environments, owned quality link accreditation chapters, and spearheaded continuous quality improvement (CQI) initiatives elevating patient safety and service excellence.
+              <div class="accordion-inner px-6 pb-6 pt-1 sm:pl-[4.75rem]">
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                  Directed frontline health and patient services operations across high-volume clinical environments and served as Quality Link Chapter Owner—driving accreditation chapter readiness, continuous quality improvement (CQI), and service excellence across multi-specialty teams.
                 </p>
                 <div class="flex flex-wrap gap-2">
                   <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Accreditation Chapter Ownership</span>
                   <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Continuous Quality Improvement</span>
-                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Frontline Supervision</span>
+                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-white dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">High-Volume Operations</span>
                 </div>
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </section>
 
     <!-- ==========================================
-         6. FEATURED CASE STUDIES / SNHU HEaRT CHALLENGES
+         6. FEATURED CASE STUDIES / SNHU HEaRT
          ========================================== -->
-    <section id="projects" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="projects" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
         <div>
-          <div class="flex items-center gap-3 mb-3">
+          <div class="flex items-center gap-3 mb-2">
             <span class="h-px w-8 bg-gold"></span>
-            <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealaccent dark:text-tealaccent-light">Featured Case Studies</span>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealbrand dark:text-tealbrand-light">Applied Consulting &amp; Policy</span>
           </div>
           <h2 class="font-serif font-semibold text-3xl sm:text-5xl text-navy dark:text-white tracking-tight">
-            SNHU HEaRT Challenges &amp; Research
+            Featured Case Studies &amp; HEaRT Challenges
           </h2>
         </div>
 
-        <!-- Filter Buttons -->
         <div class="flex flex-wrap gap-2" id="projectFilters" role="tablist" aria-label="Filter case studies">
-          <button type="button" data-filter="All" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-navy text-white border-navy dark:bg-tealaccent dark:border-tealaccent">
+          <button type="button" data-filter="All" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-navy text-white border-navy dark:bg-tealbrand dark:border-tealbrand">
             All
           </button>
-          <button type="button" data-filter="Value-Based Care" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-filter="Value-Based Care" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy dark:text-slate-300 dark:border-slate-700">
             Value-Based Care
           </button>
-          <button type="button" data-filter="Quality & Compliance" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-filter="Quality & Compliance" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy dark:text-slate-300 dark:border-slate-700">
             Quality &amp; Compliance
           </button>
-          <button type="button" data-filter="Health Policy" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-tealaccent dark:bg-navy dark:text-slate-300 dark:border-slate-700">
+          <button type="button" data-filter="Health Policy" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-tealbrand dark:bg-navy dark:text-slate-300 dark:border-slate-700">
             Health Policy
           </button>
         </div>
       </div>
 
-      <!-- Cards Grid -->
       <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
         <!-- Populated by JS -->
       </div>
@@ -585,12 +561,12 @@
     <!-- ==========================================
          7. CREDENTIALS & EDUCATION GRID
          ========================================== -->
-    <section id="credentials" class="py-20 sm:py-24 bg-white dark:bg-navy/50 border-y border-slate-200/80 dark:border-slate-800/80">
+    <section id="credentials" class="py-16 sm:py-24 bg-white dark:bg-navy/50 border-y border-slate-200/80 dark:border-slate-800/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
           <div class="inline-flex items-center gap-3 mb-3">
             <span class="h-px w-8 bg-gold"></span>
-            <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealaccent dark:text-tealaccent-light">Academic &amp; Board Standing</span>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealbrand dark:text-tealbrand-light">Academic &amp; Board Standing</span>
             <span class="h-px w-8 bg-gold"></span>
           </div>
           <h2 class="font-serif font-semibold text-3xl sm:text-5xl text-navy dark:text-white tracking-tight">
@@ -599,24 +575,21 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 reveal">
-
-          <!-- SNHU MHA -->
-          <div class="rounded-3xl bg-navy text-white p-7 border border-gold/45 shadow-lg flex flex-col justify-between relative overflow-hidden">
-            <div class="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-tealaccent/25 blur-2xl pointer-events-none"></div>
-            <div class="relative">
-              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gold/20 text-gold-light border border-gold/35 mb-4">
-                Expected August 2027
+          <!-- MHA -->
+          <div class="rounded-2xl bg-navy text-white p-7 border border-gold/40 shadow-md flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gold/20 text-gold-light border border-gold/30 mb-4">
+                Expected August 2027 &bull; Honor Roll
               </span>
-              <h3 class="font-serif font-semibold text-2xl text-white leading-snug mb-1.5">
+              <h3 class="font-serif font-semibold text-2xl leading-snug mb-1.5">
                 M.S. in Healthcare Administration
               </h3>
-              <p class="text-sm font-medium text-tealaccent-light">Southern New Hampshire University</p>
+              <p class="text-sm font-medium text-tealbrand-light">Southern New Hampshire University</p>
             </div>
-            <p class="relative text-xs font-semibold text-slate-300 mt-6">Honor Roll</p>
           </div>
 
-          <!-- Damascus University -->
-          <div class="rounded-3xl bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between shadow-sm hover:border-tealaccent/50 transition-colors">
+          <!-- BA -->
+          <div class="rounded-2xl bg-canvas dark:bg-navy p-7 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between hover:border-tealbrand/50 transition-colors">
             <div>
               <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-slate-200/70 dark:bg-navy-light text-navy dark:text-slate-200 mb-4">
                 Undergraduate Degree
@@ -624,67 +597,61 @@
               <h3 class="font-serif font-semibold text-2xl text-navy dark:text-white leading-snug mb-1.5">
                 B.A. in English Literature
               </h3>
-              <p class="text-sm font-medium text-tealaccent dark:text-tealaccent-light">Damascus University</p>
+              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Damascus University</p>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-6">Cross-Cultural Communication Foundation</p>
           </div>
 
           <!-- CPHQ -->
-          <div class="rounded-3xl bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between shadow-sm hover:border-tealaccent/50 transition-colors">
+          <div class="rounded-2xl bg-canvas dark:bg-navy p-7 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between hover:border-tealbrand/50 transition-colors">
             <div>
-              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealaccent/10 text-tealaccent-dark dark:text-tealaccent-light mb-4">
+              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealbrand/15 text-tealbrand dark:text-tealbrand-light mb-4">
                 CPHQ
               </span>
-              <h3 class="font-serif font-semibold text-2xl text-navy dark:text-white leading-snug mb-1.5">
+              <h3 class="font-bold text-xl text-navy dark:text-white leading-snug mb-1.5">
                 Certified Professional in Healthcare Quality
               </h3>
-              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">NAHQ</p>
+              <p class="text-sm text-slate-500 dark:text-slate-400">National Association for Healthcare Quality (NAHQ)</p>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-6">Active Board Certification</p>
           </div>
 
           <!-- CPB -->
-          <div class="rounded-3xl bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between shadow-sm hover:border-tealaccent/50 transition-colors">
+          <div class="rounded-2xl bg-canvas dark:bg-navy p-7 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between hover:border-tealbrand/50 transition-colors">
             <div>
-              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealaccent/10 text-tealaccent-dark dark:text-tealaccent-light mb-4">
+              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealbrand/15 text-tealbrand dark:text-tealbrand-light mb-4">
                 CPB
               </span>
-              <h3 class="font-serif font-semibold text-2xl text-navy dark:text-white leading-snug mb-1.5">
+              <h3 class="font-bold text-xl text-navy dark:text-white leading-snug mb-1.5">
                 Certified Professional Biller
               </h3>
-              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">AAPC</p>
+              <p class="text-sm text-slate-500 dark:text-slate-400">American Academy of Professional Coders (AAPC)</p>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-6">Active Board Certification</p>
           </div>
 
-          <!-- Cornell Strategic Leadership -->
-          <div class="rounded-3xl bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between shadow-sm hover:border-gold/60 transition-colors">
+          <!-- Cornell -->
+          <div class="rounded-2xl bg-canvas dark:bg-navy p-7 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between hover:border-gold/60 transition-colors">
             <div>
               <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-gold/15 text-gold-dark dark:text-gold-light mb-4">
                 Executive Certificate
               </span>
-              <h3 class="font-serif font-semibold text-2xl text-navy dark:text-white leading-snug mb-1.5">
+              <h3 class="font-bold text-xl text-navy dark:text-white leading-snug mb-1.5">
                 Strategic Leadership Certificate
               </h3>
-              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Cornell University</p>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Cornell University</p>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-6">Executive Leadership Credential</p>
           </div>
 
-          <!-- JHM Patient Access Leadership Academy -->
-          <div class="rounded-3xl bg-canvas dark:bg-navy border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between shadow-sm hover:border-tealaccent/50 transition-colors">
+          <!-- JHM Cohort 6 -->
+          <div class="rounded-2xl bg-canvas dark:bg-navy p-7 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between hover:border-tealbrand/50 transition-colors">
             <div>
               <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-navy/10 dark:bg-navy-light text-navy dark:text-gold-light mb-4">
-                Cohort 6 &middot; December 2026
+                December 2026
               </span>
-              <h3 class="font-serif font-semibold text-2xl text-navy dark:text-white leading-snug mb-1.5">
-                Patient Access Leadership Academy
+              <h3 class="font-bold text-xl text-navy dark:text-white leading-snug mb-1.5">
+                Patient Access Leadership Academy (Cohort 6)
               </h3>
-              <p class="text-sm font-medium text-tealaccent dark:text-tealaccent-light">Johns Hopkins Medicine</p>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Johns Hopkins Medicine</p>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-6">Completed Leadership Program</p>
           </div>
-
         </div>
       </div>
     </section>
@@ -692,26 +659,26 @@
     <!-- ==========================================
          8. LET'S CONNECT (WORKING FORMSPREE FORM)
          ========================================== -->
-    <section id="contact" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contact" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 reveal">
 
-        <!-- Left Column: Location & Networking -->
+        <!-- Left Column: Location & Note -->
         <div class="lg:col-span-5 flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-3 mb-3">
               <span class="h-px w-8 bg-gold"></span>
-              <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealaccent dark:text-tealaccent-light">Get in Touch</span>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-tealbrand dark:text-tealbrand-light">Get in Touch</span>
             </div>
             <h2 class="font-serif font-semibold text-3xl sm:text-5xl text-navy dark:text-white leading-tight mb-5">
               Let&rsquo;s Connect
             </h2>
             <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
-              Open to executive conversations regarding healthcare quality governance, international patient access, value-based care transformation, and strategic collaboration.
+              Please use the direct message form to start a conversation regarding healthcare quality governance, international patient operations, value-based care strategy, or leadership collaboration. You are also welcome to connect professionally on LinkedIn.
             </p>
 
-            <div class="space-y-4 mb-8">
-              <div class="flex items-center gap-4">
-                <div class="w-11 h-11 rounded-2xl bg-tealaccent/10 text-tealaccent dark:text-tealaccent-light flex items-center justify-center shrink-0">
+            <div class="space-y-4">
+              <div class="flex items-center gap-4 p-4 rounded-2xl bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-tealbrand/10 text-tealbrand dark:text-tealbrand-light flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
@@ -722,27 +689,20 @@
                   <div class="font-semibold text-sm sm:text-base text-navy dark:text-white">Baltimore Metropolitan Area, Maryland</div>
                 </div>
               </div>
+              <!-- Add LinkedIn block here -->
 
-              <div class="flex items-center gap-4">
-                <div class="w-11 h-11 rounded-2xl bg-navy/10 dark:bg-navy-light text-navy dark:text-gold-light flex items-center justify-center shrink-0">
+              <div class="flex items-center gap-4 p-4 rounded-2xl bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="w-11 h-11 rounded-xl bg-gold/15 text-gold-dark dark:text-gold-light flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
                   </svg>
                 </div>
                 <div>
-                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Professional Network</div>
-                  <div class="font-semibold text-sm sm:text-base text-navy dark:text-white">Portfolio Profile Link</div>
+                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Languages</div>
+                  <div class="font-semibold text-sm sm:text-base text-navy dark:text-white">English &bull; Arabic &bull; French</div>
                 </div>
               </div>
             </div>
-
-            <button id="copyProfileBtn" type="button"
-              class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-white dark:bg-navy border border-slate-300 dark:border-slate-700 text-navy dark:text-white text-sm font-semibold hover:border-tealaccent hover:text-tealaccent dark:hover:border-tealaccent-light transition-all shadow-sm">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-              </svg>
-              Copy Profile Link
-            </button>
           </div>
         </div>
 
@@ -751,47 +711,47 @@
           <div class="bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-9 shadow-sm">
             <h3 class="font-serif font-semibold text-2xl sm:text-3xl text-navy dark:text-white mb-1">Send a Direct Message</h3>
             <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-6">
-              Your inquiry will be delivered directly to my inbox.
+              All inquiries are delivered securely and directly to my inbox.
             </p>
 
             <form id="contactForm" action="https://formspree.io/f/mgayrdjr" method="POST" class="space-y-4">
-              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+              <input type="text" name="_gotcha" style="display:none" />
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="senderName" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Full Name *</label>
-                  <input id="senderName" name="name" type="text" required placeholder="Your full name"
-                    class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealaccent focus:border-transparent" />
+                  <label for="fullName" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Full Name *</label>
+                  <input id="fullName" name="name" type="text" required placeholder="Your name"
+                    class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand focus:border-transparent" />
                 </div>
                 <div>
-                  <label for="senderEmail" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Email Address *</label>
-                  <input id="senderEmail" name="email" type="email" required placeholder="you@organization.org"
-                    class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealaccent focus:border-transparent" />
+                  <label for="emailAddress" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Email Address *</label>
+                  <input id="emailAddress" name="email" type="email" required placeholder="you@organization.org"
+                    class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand focus:border-transparent" />
                 </div>
               </div>
 
               <div>
-                <label for="senderTopic" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Topic</label>
-                <select id="senderTopic" name="topic"
-                  class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealaccent focus:border-transparent">
+                <label for="topic" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Topic</label>
+                <select id="topic" name="topic"
+                  class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand focus:border-transparent">
                   <option value="Healthcare Quality & Compliance">Healthcare Quality &amp; Compliance</option>
                   <option value="International Care Coordination">International Care Coordination</option>
                   <option value="Value-Based Care & Revenue Integrity">Value-Based Care &amp; Revenue Integrity</option>
-                  <option value="Executive Leadership & Speaking">Executive Leadership &amp; Speaking</option>
-                  <option value="General Networking">General Networking</option>
+                  <option value="Executive Leadership & Collaboration">Executive Leadership &amp; Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
                 </select>
               </div>
 
               <div>
-                <label for="senderMessage" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Message *</label>
-                <textarea id="senderMessage" name="message" rows="4" required placeholder="How can we collaborate?"
-                  class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealaccent focus:border-transparent resize-none"></textarea>
+                <label for="message" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300 mb-1.5">Message *</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Share a brief note about how we can collaborate..."
+                  class="w-full px-4 py-3 rounded-xl bg-canvas dark:bg-navy-light border border-slate-200 dark:border-slate-700 text-sm text-navy dark:text-white focus:outline-none focus:ring-2 focus:ring-tealbrand focus:border-transparent resize-none"></textarea>
               </div>
 
               <div id="formStatus" class="hidden" role="status" aria-live="polite"></div>
 
               <button id="submitBtn" type="submit"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-navy dark:bg-tealaccent text-white font-semibold text-sm hover:bg-navy-light dark:hover:bg-tealaccent-dark transition-all shadow-sm disabled:opacity-60 disabled:cursor-not-allowed">
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-navy dark:bg-tealbrand text-white font-semibold text-sm hover:bg-navy-light dark:hover:bg-tealbrand-dark transition-all shadow-sm disabled:opacity-60 disabled:cursor-not-allowed">
                 Send Message
               </button>
             </form>
@@ -804,15 +764,15 @@
   <!-- ==========================================
        9. MINIMALIST EXECUTIVE FOOTER
        ========================================== -->
-  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-obsidian">
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-navy-deep">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
       <p>&copy; 2026 Nouraldeen &ldquo;Deen&rdquo; Al Khalil. All rights reserved.</p>
-      <div class="flex flex-wrap items-center gap-5 font-medium">
-        <a href="#about" class="hover:text-tealaccent transition-colors">About</a>
-        <a href="#experience" class="hover:text-tealaccent transition-colors">Experience</a>
-        <a href="#projects" class="hover:text-tealaccent transition-colors">Projects</a>
-        <a href="#credentials" class="hover:text-tealaccent transition-colors">Credentials</a>
-        <a href="#top" class="inline-flex items-center gap-1 text-navy dark:text-white font-semibold hover:text-tealaccent transition-colors">
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="#about" class="hover:text-tealbrand transition-colors">About</a>
+        <a href="#experience" class="hover:text-tealbrand transition-colors">Experience</a>
+        <a href="#projects" class="hover:text-tealbrand transition-colors">Projects</a>
+        <a href="#credentials" class="hover:text-tealbrand transition-colors">Credentials</a>
+        <a href="#top" class="inline-flex items-center gap-1 font-semibold text-navy dark:text-slate-200 hover:text-tealbrand transition-colors">
           Back to top
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
@@ -827,9 +787,9 @@
        ========================================== -->
   <div id="projectModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-panel w-full max-w-2xl bg-white dark:bg-navy border border-slate-200 dark:border-slate-700 rounded-3xl shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
-      <div class="px-6 sm:px-8 py-6 border-b border-slate-200 dark:border-slate-800 flex items-start justify-between gap-4 bg-canvas dark:bg-navy-light/60">
+      <div class="px-6 sm:px-8 py-5 border-b border-slate-200 dark:border-slate-800 flex items-start justify-between gap-4 bg-canvas dark:bg-navy-light/60">
         <div>
-          <span id="modalCategory" class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealaccent/15 text-tealaccent-dark dark:text-tealaccent-light mb-2.5"></span>
+          <span id="modalCategory" class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealbrand/15 text-tealbrand dark:text-tealbrand-light mb-2"></span>
           <h3 id="modalTitle" class="font-serif font-semibold text-2xl sm:text-3xl text-navy dark:text-white leading-tight"></h3>
         </div>
         <button id="closeModalBtn" type="button" aria-label="Close modal"
@@ -842,11 +802,11 @@
 
       <div class="px-6 sm:px-8 py-6 overflow-y-auto space-y-5 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
         <div>
-          <h4 class="text-xs font-bold uppercase tracking-widest text-tealaccent dark:text-tealaccent-light mb-1.5">Context</h4>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-tealbrand dark:text-tealbrand-light mb-1.5">Context</h4>
           <p id="modalContext"></p>
         </div>
         <div>
-          <h4 class="text-xs font-bold uppercase tracking-widest text-tealaccent dark:text-tealaccent-light mb-1.5">Approach</h4>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-tealbrand dark:text-tealbrand-light mb-1.5">Approach</h4>
           <p id="modalApproach"></p>
         </div>
         <div class="p-5 rounded-2xl bg-canvas dark:bg-navy-light/70 border border-slate-200 dark:border-slate-700">
@@ -856,26 +816,18 @@
       </div>
 
       <div class="px-6 sm:px-8 py-4 border-t border-slate-200 dark:border-slate-800 flex justify-end bg-canvas dark:bg-navy-light/60">
-        <button id="modalCloseFooterBtn" type="button" class="px-6 py-2.5 rounded-full bg-navy dark:bg-tealaccent text-white text-sm font-semibold hover:bg-navy-light dark:hover:bg-tealaccent-dark transition-colors">
-          Close
+        <button id="modalCloseFooterBtn" type="button" class="px-6 py-2.5 rounded-full bg-navy dark:bg-tealbrand text-white text-sm font-semibold hover:bg-navy-light dark:hover:bg-tealbrand-dark transition-colors">
+          Close Case Study
         </button>
       </div>
     </div>
-  </div>
-
-  <!-- Toast Feedback -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 px-5 py-3.5 rounded-full bg-navy dark:bg-tealaccent text-white text-sm font-semibold shadow-2xl ring-1 ring-gold/40 flex items-center gap-2.5">
-    <svg class="w-4 h-4 text-gold-light dark:text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-    </svg>
-    <span id="toastMessage">Profile link copied to clipboard!</span>
   </div>
 
   <!-- ==========================================
        APPLICATION LOGIC
        ========================================== -->
   <script>
-    // 1. Light / Dark Mode Toggle (persisted in localStorage)
+    // 1. Theme Toggle with localStorage Persistence
     const themeToggle = document.getElementById('themeToggle');
     const sunIcon = document.getElementById('sunIcon');
     const moonIcon = document.getElementById('moonIcon');
@@ -896,7 +848,7 @@
       syncThemeIcons();
     });
 
-    // 2. Mobile Menu Toggle
+    // 2. Mobile Navigation Menu
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
@@ -904,7 +856,7 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    // 3. Scroll Reveal Animations (IntersectionObserver)
+    // 3. Smooth Scroll-Reveal Animations
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -912,7 +864,7 @@
           revealObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
     // 4. Interactive Core Competencies Tabs
@@ -920,48 +872,48 @@
       quality: {
         title: 'Quality & Safety',
         summary: 'Grounded in NAHQ CPHQ principles and 12 years of accreditation chapter ownership across high-volume clinical environments.',
-        items: ['Just Culture & Accountability', 'Accreditation Readiness', 'Continuous Quality Improvement', 'Regulatory Compliance']
+        items: ['Just Culture & Accountability', 'Accreditation Readiness', 'Continuous Quality Improvement (CQI)', 'Regulatory Compliance Governance']
       },
       rcm: {
         title: 'Revenue Cycle & Billing',
-        summary: 'Precision in billing accuracy, payer compliance, and value-based payment integrity informed by AAPC CPB certification.',
-        items: ['Front-End Revenue Integrity', 'AAPC CPB Billing Standards', 'Episode-of-Care Cost Analysis', 'Payer Compliance']
+        summary: 'Applied expertise in billing accuracy, payer compliance, and value-based payment models backed by AAPC CPB certification.',
+        items: ['Episode-of-Care Cost Analysis', 'AAPC CPB Standards', 'Payer Compliance Integrity', 'Front-End Revenue Readiness']
       },
       intl: {
         title: 'International Care Coordination',
-        summary: 'End-to-end navigation for complex cross-border patients at Johns Hopkins Medicine International across clinical and administrative units.',
-        items: ['Cross-Border Care Pathways', 'Translation Workflows', 'Multidisciplinary Scheduling', 'Patient Experience Excellence']
+        summary: 'End-to-end coordination for complex international patients at Johns Hopkins Medicine International across clinical and administrative units.',
+        items: ['Cross-Border Care Pathways', 'Translation Workflows', 'Multidisciplinary Scheduling', 'Patient Experience Optimization']
       },
       leadership: {
         title: 'Strategic Leadership',
-        summary: 'Operational discipline and people-first supervision shaped by Cornell Strategic Leadership and the JHM Patient Access Leadership Academy.',
-        items: ['Cornell Strategic Leadership', 'Frontline Team Supervision', 'Process Standardization', 'Stakeholder Alignment']
+        summary: 'People-first supervision and executive discipline reinforced by Cornell Strategic Leadership and the JHM Leadership Academy.',
+        items: ['Cornell Strategic Leadership', 'Frontline Team Supervision', 'Process Standardization', 'Cross-Functional Alignment']
       },
       multilingual: {
         title: 'Multilingual Operations',
-        summary: 'Culturally attuned communication across diverse international patient populations and multidisciplinary teams.',
-        items: ['English (Fluent)', 'Arabic (Native)', 'French (Active Study)', 'Cross-Cultural Service Delivery']
+        summary: 'Culturally attuned communication supporting diverse international patient populations and multidisciplinary teams.',
+        items: ['English (Fluent)', 'Arabic (Native)', 'French (Active Study)', 'Cross-Cultural Service Excellence']
       }
     };
 
-    const compPanel = document.getElementById('competencyPanel');
+    const competencyPanel = document.getElementById('competencyPanel');
     function renderCompetency(key) {
       const data = competencies[key];
-      compPanel.style.opacity = '0';
+      competencyPanel.style.opacity = '0';
       setTimeout(() => {
-        compPanel.innerHTML = `
-          <h3 class="font-bold text-lg text-navy dark:text-white mb-2">${data.title}</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">${data.summary}</p>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        competencyPanel.innerHTML = `
+          <h3 class="font-bold text-lg text-navy dark:text-white mb-1.5">${data.title}</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">${data.summary}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             ${data.items.map(item => `
-              <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white dark:bg-navy border border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm font-medium text-navy dark:text-slate-200">
-                <span class="w-1.5 h-1.5 rounded-full bg-tealaccent shrink-0"></span>
+              <div class="flex items-center gap-2.5 text-sm font-medium text-navy dark:text-slate-200">
+                <span class="w-2 h-2 rounded-full bg-tealbrand dark:bg-tealbrand-light shrink-0"></span>
                 <span>${item}</span>
               </div>
             `).join('')}
           </div>
         `;
-        compPanel.style.opacity = '1';
+        competencyPanel.style.opacity = '1';
       }, 120);
     }
     renderCompetency('quality');
@@ -969,19 +921,19 @@
     document.querySelectorAll('.comp-tab').forEach(tab => {
       tab.addEventListener('click', () => {
         document.querySelectorAll('.comp-tab').forEach(t => {
-          t.classList.remove('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealaccent', 'dark:border-tealaccent');
+          t.classList.remove('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealbrand', 'dark:border-tealbrand');
           t.classList.add('bg-canvas', 'text-slate-700', 'border-slate-200', 'dark:bg-navy-light', 'dark:text-slate-300', 'dark:border-slate-700');
         });
         tab.classList.remove('bg-canvas', 'text-slate-700', 'border-slate-200', 'dark:bg-navy-light', 'dark:text-slate-300', 'dark:border-slate-700');
-        tab.classList.add('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealaccent', 'dark:border-tealaccent');
+        tab.classList.add('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealbrand', 'dark:border-tealbrand');
         renderCompetency(tab.dataset.comp);
       });
     });
 
-    // 5. Experience Accordion Timeline
-    document.querySelectorAll('.accordion-trigger').forEach(btn => {
-      btn.addEventListener('click', () => {
-        btn.closest('.accordion-item').classList.toggle('open');
+    // 5. Expandable Experience Accordion
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        trigger.closest('.accordion-item').classList.toggle('open');
       });
     });
 
@@ -992,13 +944,13 @@
         title: 'MU Health Care — CMS Transforming Episode Accountability Model (TEAM) Proposal',
         category: 'Value-Based Care',
         tag: 'SNHU HEaRT Challenge',
-        summary: 'Consulting proposal aligning surgical care redesign and 30-day episode cost containment with CMS’s mandatory TEAM framework.',
+        summary: 'Consulting proposal aligning surgical care redesign and episode cost containment with CMS’s mandatory 30-day episode accountability model.',
         context: 'Under CMS’s Transforming Episode Accountability Model (TEAM), acute care hospitals face heightened financial and clinical accountability across 30-day surgical episodes.',
-        approach: 'Evaluated episode-of-care cost drivers, mapped care transition bottlenecks from pre-op through post-acute recovery, and structured multidisciplinary governance aligned with TEAM benchmarks.',
+        approach: 'Evaluated episode-of-care cost drivers, mapped care transition bottlenecks across pre-op, inpatient, and post-acute stages, and structured governance recommendations.',
         deliverables: [
-          'Executive consulting brief detailing 30-day episode redesign levers.',
-          'Post-acute coordination and cost-containment roadmap.',
-          'Quality reporting and stakeholder accountability matrix.'
+          'Executive brief outlining 30-day surgical episode redesign levers.',
+          'Cost-containment and post-acute care coordination blueprint.',
+          'Quality reporting and stakeholder accountability framework.'
         ]
       },
       {
@@ -1006,12 +958,12 @@
         title: 'MU Health Care — Just Culture & Regulatory Compliance Framework',
         category: 'Quality & Compliance',
         tag: 'SNHU HEaRT Challenge',
-        summary: 'Proposal aligning transparent error reporting, Just Culture accountability, and regulatory compliance standards.',
-        context: 'Healthcare systems must balance psychological safety for error reporting with clear accountability to sustain patient safety and meet evolving regulatory expectations.',
-        approach: 'Applied NAHQ CPHQ principles to design a decision pathway distinguishing human error, at-risk behavior, and reckless behavior inside compliance workflows.',
+        summary: 'Framework uniting transparent error reporting, Just Culture accountability, and regulatory compliance standards.',
+        context: 'Healthcare systems must balance psychological safety for transparent error reporting with consistent accountability and accreditation readiness.',
+        approach: 'Applied NAHQ CPHQ quality principles to draft a pathway distinguishing human error, at-risk behavior, and reckless behavior inside existing compliance workflows.',
         deliverables: [
-          'Just Culture accountability rubric for frontline and leadership review.',
-          'Coaching protocol reinforcing non-punitive safety reporting.',
+          'Just Culture decision rubric for leadership and frontline review.',
+          'Coaching steps reinforcing non-punitive safety reporting.',
           'Regulatory compliance alignment checklist.'
         ]
       },
@@ -1019,28 +971,28 @@
         id: 3,
         title: 'Childhood Immunizations — Health Effectiveness Analysis Program (HEAP) Cost-Effectiveness Brief',
         category: 'Health Policy',
-        tag: 'Evidence Appraisal',
-        summary: 'Critical appraisal of payer-perspective cost-effectiveness evidence, HPV vaccination QALY benchmarks, and baseline modeling.',
-        context: 'Public health and payer investment decisions depend on rigorous economic evaluations that accurately reflect baseline epidemiology and long-term outcomes.',
+        tag: 'Health Policy Analysis',
+        summary: 'Critical appraisal of payer-perspective cost-effectiveness evidence, QALY benchmarks, and pre-vaccine baseline limitations.',
+        context: 'Public health and payer investment decisions rely on rigorous economic evaluations that accurately reflect baseline epidemiology and long-term outcomes.',
         approach: 'Reviewed cost-effectiveness literature from the payer perspective, examining QALY benchmarks for HPV vaccination and methodological constraints of pre-vaccine baselines.',
         deliverables: [
-          'Methodological appraisal of pre-vaccine baseline modeling limitations.',
-          'Summary of payer-perspective QALY benchmarks for policy review.',
-          'Evidence-based recommendations supporting preventive coverage.'
+          'Evidence appraisal summary highlighting baseline modeling constraints.',
+          'Evaluation of payer-perspective QALY benchmarks.',
+          'Policy-oriented takeaways for population health decision-makers.'
         ]
       },
       {
         id: 4,
         title: 'The Johns Hopkins Hospital — Economic Principles & International Demand Analysis (IHP-620)',
-        category: 'Value-Based Care',
+        category: 'Health Policy',
         tag: 'Graduate Economics · IHP-620',
-        summary: 'Graduate healthcare economics analysis evaluating nonprofit teaching hospital operations, Form 990 disclosures, and international demand.',
-        context: 'Academic health systems balance complex nonprofit missions, payer-mix pressures, and specialized global demand within competitive markets.',
-        approach: 'Analyzed publicly available financial disclosures (IRS Form 990) alongside economic demand principles to evaluate operational sustainability and international service drivers.',
+        summary: 'Graduate healthcare economics analysis evaluating nonprofit teaching hospital operations, public financial disclosures, and international patient demand.',
+        context: 'Academic medical centers balance nonprofit missions, payer mix pressures, and specialized global demand within competitive markets.',
+        approach: 'Analyzed public financial records (IRS Form 990) alongside economic demand principles to assess operational sustainability and international service dynamics.',
         deliverables: [
-          'Synthesis of IRS Form 990 financial and operational indicators.',
-          'Analysis of elasticity and demand drivers for international care.',
-          'Strategic linkage between microeconomic theory and academic medical centers.'
+          'Synthesis of Form 990 operational data into executive insights.',
+          'Assessment of elasticity and drivers shaping international patient demand.',
+          'Strategic link between microeconomic theory and academic hospital planning.'
         ]
       }
     ];
@@ -1050,22 +1002,22 @@
       const filtered = filter === 'All' ? projects : projects.filter(p => p.category === filter);
       projectsGrid.innerHTML = filtered.map(p => `
         <article data-id="${p.id}"
-          class="project-card group cursor-pointer bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-3xl p-7 shadow-sm hover:shadow-xl hover:border-tealaccent/60 dark:hover:border-tealaccent/60 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between h-full">
+          class="project-card group cursor-pointer bg-white dark:bg-navy border border-slate-200 dark:border-slate-800 rounded-2xl p-7 shadow-sm hover:shadow-xl hover:border-tealbrand/60 dark:hover:border-tealbrand/60 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between h-full">
           <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealaccent/10 text-tealaccent-dark dark:text-tealaccent-light">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+              <span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-tealbrand/10 text-tealbrand dark:text-tealbrand-light">
                 ${p.category}
               </span>
               <span class="text-[11px] font-semibold text-gold-dark dark:text-gold-light">${p.tag}</span>
             </div>
-            <h3 class="font-serif font-semibold text-2xl text-navy dark:text-white group-hover:text-tealaccent dark:group-hover:text-tealaccent-light transition-colors mb-3 leading-snug">
+            <h3 class="font-serif font-semibold text-xl sm:text-2xl text-navy dark:text-white group-hover:text-tealbrand dark:group-hover:text-tealbrand-light transition-colors mb-3 leading-snug">
               ${p.title}
             </h3>
             <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
               ${p.summary}
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy dark:text-white group-hover:text-tealaccent dark:group-hover:text-tealaccent-light">
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy dark:text-white group-hover:text-tealbrand dark:group-hover:text-tealbrand-light">
             <span>View Case Study</span>
             <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -1083,11 +1035,11 @@
     document.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.filter-btn').forEach(b => {
-          b.classList.remove('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealaccent', 'dark:border-tealaccent');
+          b.classList.remove('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealbrand', 'dark:border-tealbrand');
           b.classList.add('bg-white', 'text-slate-700', 'border-slate-200', 'dark:bg-navy', 'dark:text-slate-300', 'dark:border-slate-700');
         });
         btn.classList.remove('bg-white', 'text-slate-700', 'border-slate-200', 'dark:bg-navy', 'dark:text-slate-300', 'dark:border-slate-700');
-        btn.classList.add('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealaccent', 'dark:border-tealaccent');
+        btn.classList.add('active', 'bg-navy', 'text-white', 'border-navy', 'dark:bg-tealbrand', 'dark:border-tealbrand');
         renderProjects(btn.dataset.filter);
       });
     });
@@ -1118,70 +1070,41 @@
       if (e.key === 'Escape' && modal.classList.contains('active')) closeProjectModal();
     });
 
-    // 7. Copy Profile Link Button + Toast
-    const toast = document.getElementById('toast');
-    const toastMessage = document.getElementById('toastMessage');
-    let toastTimer;
-    function showToast(msg) {
-      toastMessage.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
-    }
-
-    document.getElementById('copyProfileBtn').addEventListener('click', () => {
-      const profileUrl = 'https://nouraldeen-alkhalil.github.io/nouraldeen/';
-      const temp = document.createElement('input');
-      temp.value = profileUrl;
-      document.body.appendChild(temp);
-      temp.select();
-      try {
-        document.execCommand('copy');
-        showToast('Profile link copied to clipboard!');
-      } catch (err) {
-        showToast('Unable to copy automatically.');
-      }
-      document.body.removeChild(temp);
-    });
-
-    // 8. Working Formspree AJAX Contact Form
-    const form = document.getElementById('contactForm');
+    // 7. Working Formspree Contact Form (fetch API)
+    const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('formStatus');
     const submitBtn = document.getElementById('submitBtn');
 
-    if (form) {
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending...';
-        formStatus.className = 'hidden';
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+      formStatus.classList.add('hidden');
 
-        try {
-          const response = await fetch('https://formspree.io/f/mgayrdjr', {
-            method: 'POST',
-            body: new FormData(form),
-            headers: { 'Accept': 'application/json' }
-          });
+      try {
+        const response = await fetch('https://formspree.io/f/mgayrdjr', {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
 
-          if (response.ok) {
-            form.reset();
-            formStatus.className = 'p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-200 text-sm font-medium';
-            formStatus.innerHTML = '<strong>Message sent!</strong> Thank you for reaching out — I will respond shortly.';
-            formStatus.classList.remove('hidden');
-            showToast('Message sent successfully!');
-          } else {
-            throw new Error('Submission failed');
-          }
-        } catch (err) {
-          formStatus.className = 'p-4 rounded-xl bg-red-50 dark:bg-red-900/30 border border-red-200 dark:border-red-800 text-red-800 dark:text-red-200 text-sm font-medium';
-          formStatus.innerHTML = 'Something went wrong while sending your message. Please try again shortly.';
+        if (response.ok) {
+          contactForm.reset();
+          formStatus.className = 'p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-800 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-800 text-sm';
+          formStatus.innerHTML = '<strong>Message sent!</strong> Thank you for reaching out — I will respond shortly.';
           formStatus.classList.remove('hidden');
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Send Message';
+        } else {
+          throw new Error('Form submission failed');
         }
-      });
-    }
+      } catch (err) {
+        formStatus.className = 'p-4 rounded-xl bg-red-50 dark:bg-red-900/30 text-red-800 dark:text-red-200 border border-red-200 dark:border-red-800 text-sm';
+        formStatus.innerHTML = 'Something went wrong sending your message. Please try again in a moment.';
+        formStatus.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Message';
+      }
+    });
   </script>
 </body>
 </html>
